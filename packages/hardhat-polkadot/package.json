@@ -65,7 +65,7 @@
         "jscodeshift": "^17.3.0",
         "picocolors": "^1.1.1",
         "semver": "^7.7.2",
-        "ws": "^8.18.3"
+        "ws": "^8.23.0"
     },
     "peerDependencies": {
         "hardhat": "^2.26.0"
